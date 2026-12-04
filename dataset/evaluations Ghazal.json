@@ -8,8 +8,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -22,8 +22,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -36,8 +36,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -53,8 +53,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 50.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -68,8 +68,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -83,7 +83,8 @@
         "format_adherence": "Minor errors",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 3,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 66.6,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -99,10 +100,10 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3,
-        "premise_coverage_2": 3,
-        "premise_coverage_3": 0,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
+        "premise_coverage_2": 100.0,
+        "premise_coverage_3": 0.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "Mostly relevant",
         "quantity_compliance": "2 or less than 2 counts off",
@@ -115,8 +116,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -130,7 +131,8 @@
         "format_adherence": "Minor errors",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -146,8 +148,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 5,
-        "premise_coverage_1": 7,
+        "premise_coverage_0": 71.43,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "More than 2 counts off",
@@ -160,8 +162,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -174,8 +176,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 4,
+        "premise_coverage_0": 80.0,
+        "premise_coverage_1": 80.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "2 or less than 2 counts off",
@@ -190,8 +192,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 4,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "Partially relevant",
         "quantity_compliance": "All counts correct",
@@ -204,8 +206,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -219,7 +221,8 @@
         "format_adherence": "Minor errors",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 50,
+        "premise_coverage_1": 100,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -235,9 +238,9 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Unrelated",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 3,
-        "premise_coverage_2": 3,
+        "premise_coverage_0": 40.0,
+        "premise_coverage_1": 60.0,
+        "premise_coverage_2": 60.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "Mostly irrelevant",
         "quantity_compliance": "2 or less than 2 counts off",
@@ -250,8 +253,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -265,7 +268,8 @@
         "format_adherence": "Minor errors",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -281,8 +285,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 3,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 75.0,
         "premise_impact": "Most premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -295,8 +299,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -309,8 +313,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -325,8 +329,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -339,8 +343,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -354,7 +358,8 @@
         "format_adherence": "Minor errors",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 75,
+        "premise_coverage_1": 100,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -369,8 +374,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 4,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -384,8 +389,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -398,8 +403,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 4,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -414,8 +419,8 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -429,10 +434,10 @@
         "format_adherence": "Perfect",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 0,
-        "premise_coverage_1": 2,
-        "premise_coverage_2": 2,
-        "premise_coverage_3": 2,
+        "premise_coverage_0": 0.0,
+        "premise_coverage_1": 100.0,
+        "premise_coverage_2": 100.0,
+        "premise_coverage_3": 100.0,
         "premise_impact": "Most premises linked",
         "premise_relevance_score": "Mostly relevant",
         "quantity_compliance": "2 or less than 2 counts off",
@@ -446,7 +451,8 @@
         "format_adherence": "Minor errors",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -465,8 +471,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "llava": {
         "format_adherence": "Perfect",
@@ -479,8 +485,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_2": "Strong match",
         "human_alignment_1": "Strong match",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 4
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Minor errors",
@@ -494,7 +500,8 @@
         "human_alignment_1": "Conclusion only",
         "human_alignment_2": "Conclusion only",
         "comment": "not valid coverage for premise",
-        "premise_coverage_0": 1
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100
       }
     },
     "24": {
@@ -509,8 +516,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "comment": "two premises are almost the same! repeated one."
       },
       "llava": {
@@ -524,8 +531,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -538,8 +545,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "25": {
@@ -553,8 +560,8 @@
         "conclusion_relevance_score": "All relevant",
         "conclusion_validity": "Mostly follows",
         "conclusion_novelty": "Moderate",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 4,
+        "premise_coverage_0": 75.0,
+        "premise_coverage_1": 100.0,
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Unrelated"
       },
@@ -570,8 +577,8 @@
         "visual_grounding": "Strictly visual",
         "conclusion_novelty": "Insightful",
         "conclusion_validity": "Clearly follows",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 66.67,
+        "premise_coverage_1": 66.67
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -584,8 +591,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "comment": "it couldnt recognise santa maybe becsuse there is no snow. it just mentioned a person in red dress. and in the conclusion also we have no clue of santa"
       }
     },
@@ -601,8 +608,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "comment": "it saws the group of alive animal which are not that much visibile on first look."
       },
       "llava": {
@@ -616,8 +623,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -630,8 +637,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "29": {
@@ -647,7 +654,8 @@
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
         "comment": "not valid coverage",
-        "premise_coverage_0": 1
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 50
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -660,8 +668,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "llava": {
         "format_adherence": "Perfect",
@@ -675,8 +683,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "30": {
@@ -691,9 +699,9 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
-        "premise_coverage_2": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
+        "premise_coverage_2": 100.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -706,8 +714,8 @@
         "conclusion_relevance_score": "All relevant",
         "conclusion_novelty": "Insightful",
         "visual_grounding": "Strictly visual",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Perfect",
@@ -720,8 +728,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 4
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "31": {
@@ -736,9 +744,9 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Conclusion only",
         "human_alignment_2": "Conclusion only",
-        "premise_coverage_1": 3,
-        "premise_coverage_2": 3,
-        "premise_coverage_0": 3,
+        "premise_coverage_1": 75.0,
+        "premise_coverage_2": 75.0,
+        "premise_coverage_0": 75.0,
         "comment": "interesting. in some premises models generate conlcusion. they saw sth aqnd theay decide what would it shows."
       },
       "nemotron": {
@@ -750,8 +758,8 @@
         "conclusion_validity": "Clearly follows",
         "conclusion_novelty": "Moderate",
         "visual_grounding": "Strictly visual",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "comment": "",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match"
@@ -767,8 +775,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "32": {
@@ -783,8 +791,8 @@
         "conclusion_validity": "Clearly follows",
         "conclusion_novelty": "Insightful",
         "visual_grounding": "Strictly visual",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Perfect",
@@ -797,8 +805,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 75.0,
+        "premise_coverage_1": 75.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -811,9 +819,9 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Unrelated",
-        "premise_coverage_0": 2,
-        "premise_coverage_2": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_2": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "34": {
@@ -829,8 +837,8 @@
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
         "comment": "evsluation was hard because c1 might be similar to h1 while c2 has another focus.",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 66.67,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Minor errors",
@@ -844,7 +852,8 @@
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
         "comment": "invalid premise coverage",
-        "premise_coverage_0": 1
+        "premise_coverage_0": 50,
+        "premise_coverage_1": 100
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -856,8 +865,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "premise_impact": "Most premises linked"
       }
     },
@@ -873,8 +882,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Perfect",
@@ -887,15 +896,15 @@
         "conclusion_validity": "Clearly follows",
         "conclusion_relevance_score": "All relevant",
         "premise_impact": "All premises linked",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 75.0,
+        "premise_coverage_1": 75.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
         "quantity_compliance": "All counts correct",
         "premise_relevance_score": "Mostly relevant",
-        "premise_coverage_0": 1,
-        "premise_coverage_1": 1,
+        "premise_coverage_0": 50.0,
+        "premise_coverage_1": 50.0,
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Unrelated",
         "visual_grounding": "Minor external",
@@ -917,8 +926,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "comment": "saw no visible vegetation",
@@ -932,8 +941,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 66.67,
+        "premise_coverage_1": 100.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -946,8 +955,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "45": {
@@ -962,8 +971,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Unrelated",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 66.67,
+        "premise_coverage_1": 66.67
       },
       "nemotron": {
         "format_adherence": "Minor errors",
@@ -976,7 +985,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 50,
+        "premise_coverage_1": 100,
         "comment": "not vali premise"
       },
       "minicpm": {
@@ -990,8 +1000,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "48": {
@@ -1007,8 +1017,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 4
+        "premise_coverage_0": 75.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Minor errors",
@@ -1021,7 +1031,8 @@
         "conclusion_novelty": "Insightful",
         "human_alignment_2": "Different focus",
         "human_alignment_1": "Different focus",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 50,
+        "premise_coverage_1": 75,
         "comment": "not valid coverage"
       },
       "minicpm": {
@@ -1035,8 +1046,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Unrelated",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 66.67,
+        "premise_coverage_1": 100.0
       }
     },
     "49": {
@@ -1046,9 +1057,9 @@
         "premise_relevance_score": "All relevant",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 5,
-        "premise_coverage_1": 4,
-        "premise_coverage_2": 6,
+        "premise_coverage_0": 83.33,
+        "premise_coverage_1": 66.67,
+        "premise_coverage_2": 100.0,
         "premise_impact": "All premises linked",
         "conclusion_relevance_score": "Mostly relevant",
         "conclusion_validity": "Clearly follows",
@@ -1059,14 +1070,15 @@
         "format_adherence": "Minor errors",
         "quantity_compliance": "All counts correct",
         "premise_relevance_score": "Mostly relevant",
-        "premise_impact": "All premises linked",
+        "premise_impact": "Most premises linked",
         "conclusion_relevance_score": "All relevant",
         "conclusion_validity": "Clearly follows",
         "conclusion_novelty": "Insightful",
         "visual_grounding": "Minor external",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 75,
+        "premise_coverage_1": 75,
         "comment": "invalid coverage"
       },
       "minicpm": {
@@ -1080,8 +1092,8 @@
         "conclusion_novelty": "Moderate",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "51": {
@@ -1097,7 +1109,8 @@
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
         "comment": "invalid coverage",
-        "premise_coverage_0": 1
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -1110,8 +1123,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Unrelated",
-        "premise_coverage_0": 1,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 50.0,
+        "premise_coverage_1": 100.0
       },
       "llava": {
         "format_adherence": "Perfect",
@@ -1124,8 +1137,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "52": {
@@ -1140,8 +1153,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 50.0,
+        "premise_coverage_1": 50.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -1154,8 +1167,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Perfect",
@@ -1168,8 +1181,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Conclusion only",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 50.0,
+        "premise_coverage_1": 75.0
       }
     },
     "54": {
@@ -1184,8 +1197,8 @@
         "conclusion_novelty": "Paraphrase",
         "conclusion_validity": "Weakly follows",
         "conclusion_relevance_score": "Mostly relevant",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "comment": "one of the conclusions is fro the image not premises"
       },
       "llava": {
@@ -1199,8 +1212,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Perfect",
@@ -1213,8 +1226,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 4
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "55": {
@@ -1222,14 +1235,15 @@
         "format_adherence": "Minor errors",
         "quantity_compliance": "All counts correct",
         "premise_relevance_score": "All relevant",
-        "premise_impact": "All premises linked",
+        "premise_impact": "Most premises linked",
         "conclusion_relevance_score": "All relevant",
         "conclusion_validity": "Clearly follows",
         "conclusion_novelty": "Insightful",
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 66.6,
+        "premise_coverage_1": 66.6,
         "comment": "invalid premise coverage"
       },
       "llava": {
@@ -1244,8 +1258,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -1258,8 +1272,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "58": {
@@ -1274,8 +1288,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 4
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -1288,8 +1302,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Unrelated",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "llava": {
         "format_adherence": "Perfect",
@@ -1302,8 +1316,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "64": {
@@ -1318,8 +1332,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -1332,8 +1346,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Minor errors",
@@ -1346,7 +1360,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100,
         "comment": "invalid coverage\nwe have some interesting stufff in premises. it mention sth and then it decide that the observasion shows sth. maybe it is a conclusion"
       }
     },
@@ -1363,8 +1378,8 @@
         "conclusion_novelty": "Moderate",
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Unrelated",
-        "premise_coverage_0": 1,
-        "premise_coverage_1": 1
+        "premise_coverage_0": 50.0,
+        "premise_coverage_1": 50.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -1377,21 +1392,22 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Minor errors",
         "quantity_compliance": "All counts correct",
         "premise_relevance_score": "All relevant",
-        "premise_impact": "All premises linked",
+        "premise_impact": "Most premises linked",
         "conclusion_relevance_score": "All relevant",
         "conclusion_validity": "Clearly follows",
         "conclusion_novelty": "Insightful",
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 50,
+        "premise_coverage_1": 75,
         "comment": "invalid coverage"
       }
     },
@@ -1407,22 +1423,23 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "comment": "it didnt see the. mask which was an important sign"
       },
       "nemotron": {
         "format_adherence": "Minor errors",
         "quantity_compliance": "All counts correct",
         "premise_relevance_score": "All relevant",
-        "premise_impact": "All premises linked",
+        "premise_impact": "Most premises linked",
         "conclusion_relevance_score": "All relevant",
         "conclusion_validity": "Mostly follows",
         "conclusion_novelty": "Paraphrase",
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 75,
+        "premise_coverage_1": 75,
         "comment": "invalid coverage"
       },
       "llava": {
@@ -1436,8 +1453,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "68": {
@@ -1452,8 +1469,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 5,
-        "premise_coverage_1": 6,
+        "premise_coverage_0": 83.33,
+        "premise_coverage_1": 100.0,
         "comment": "it really sa that people are not there. and then conclude evacuation orders"
       },
       "minicpm": {
@@ -1467,8 +1484,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Minor errors",
@@ -1481,7 +1498,8 @@
         "conclusion_novelty": "Moderate",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 33.3,
         "comment": "it saw river."
       }
     },
@@ -1497,8 +1515,8 @@
         "visual_grounding": "Some external",
         "human_alignment_1": "Conclusion only",
         "human_alignment_2": "Conclusion only",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "comment": "it saw 2 map. while we hwve only one"
       },
       "minicpm": {
@@ -1512,8 +1530,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Perfect",
@@ -1526,8 +1544,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 4
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "70": {
@@ -1542,14 +1560,14 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Perfect",
         "quantity_compliance": "All counts correct",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 4,
+        "premise_coverage_0": 50.0,
+        "premise_coverage_1": 100.0,
         "premise_relevance_score": "All relevant",
         "premise_impact": "All premises linked",
         "conclusion_relevance_score": "All relevant",
@@ -1570,8 +1588,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Conclusion only",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "comment": "much better than human"
       }
     },
@@ -1587,8 +1605,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 1
+        "premise_coverage_0": 50.0,
+        "premise_coverage_1": 25.0
       },
       "llava": {
         "format_adherence": "Perfect",
@@ -1601,8 +1619,8 @@
         "visual_grounding": "Some external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 66.67,
+        "premise_coverage_1": 66.67
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -1615,8 +1633,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "72": {
@@ -1631,8 +1649,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3,
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0,
         "comment": "nice that it could saw the roads and houses while human didnt"
       },
       "llava": {
@@ -1646,9 +1664,9 @@
         "conclusion_validity": "Weakly follows",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2,
-        "premise_coverage_2": 2,
+        "premise_coverage_0": 66.67,
+        "premise_coverage_1": 66.67,
+        "premise_coverage_2": 66.67,
         "comment": "nice. that ot saw urban deelopment while human didnt"
       },
       "minicpm": {
@@ -1662,8 +1680,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "75": {
@@ -1678,8 +1696,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "llava": {
         "format_adherence": "Perfect",
@@ -1692,8 +1710,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 50.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -1706,8 +1724,8 @@
         "conclusion_novelty": "Moderate",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "76": {
@@ -1722,8 +1740,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "llava": {
         "format_adherence": "Perfect",
@@ -1736,8 +1754,8 @@
         "conclusion_validity": "Weakly follows",
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Unrelated",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 75.0,
+        "premise_coverage_1": 75.0
       },
       "nemotron": {
         "format_adherence": "Perfect",
@@ -1750,8 +1768,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 4
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "77": {
@@ -1766,8 +1784,8 @@
         "conclusion_validity": "Mostly follows",
         "conclusion_novelty": "Moderate",
         "visual_grounding": "Strictly visual",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 75.0,
+        "premise_coverage_1": 75.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -1780,8 +1798,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Perfect",
@@ -1794,8 +1812,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "79": {
@@ -1810,8 +1828,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Unrelated",
-        "premise_coverage_0": 0,
-        "premise_coverage_1": 0
+        "premise_coverage_0": 0.0,
+        "premise_coverage_1": 0.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -1825,21 +1843,22 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Conclusion only",
-        "premise_coverage_0": 1,
-        "premise_coverage_1": 1
+        "premise_coverage_0": 50.0,
+        "premise_coverage_1": 50.0
       },
       "nemotron": {
         "format_adherence": "Minor errors",
         "quantity_compliance": "All counts correct",
         "premise_relevance_score": "All relevant",
-        "premise_impact": "All premises linked",
+        "premise_impact": "Most premises linked",
         "conclusion_relevance_score": "All relevant",
         "conclusion_validity": "Clearly follows",
         "conclusion_novelty": "Insightful",
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 66.6,
+        "premise_coverage_1": 66.6,
         "comment": "invalid coverage"
       }
     },
@@ -1855,7 +1874,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100,
         "comment": "invalid coverage "
       },
       "llava": {
@@ -1869,8 +1889,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -1883,8 +1903,8 @@
         "conclusion_novelty": "Insightful",
         "conclusion_validity": "Clearly follows",
         "conclusion_relevance_score": "All relevant",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     },
     "85": {
@@ -1900,8 +1920,8 @@
         "visual_grounding": "Minor external",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 66.67,
+        "premise_coverage_1": 100.0
       },
       "llava": {
         "format_adherence": "Perfect",
@@ -1914,8 +1934,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 4
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Minor errors",
@@ -1928,7 +1948,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100,
         "comment": "invalid coverage"
       }
     },
@@ -1939,8 +1960,8 @@
         "quantity_compliance": "2 or less than 2 counts off",
         "premise_relevance_score": "All relevant",
         "premise_impact": "All premises linked",
-        "premise_coverage_1": 5,
-        "premise_coverage_0": 4,
+        "premise_coverage_1": 100.0,
+        "premise_coverage_0": 80.0,
         "conclusion_relevance_score": "All relevant",
         "conclusion_validity": "Clearly follows",
         "conclusion_novelty": "Insightful",
@@ -1960,12 +1981,12 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 4,
+        "premise_coverage_0": 75.0,
+        "premise_coverage_1": 100.0,
         "format_adherence": "Perfect",
         "quantity_compliance": "All counts correct",
         "premise_relevance_score": "All relevant",
@@ -1990,8 +2011,8 @@
         "visual_grounding": "Some external",
         "conclusion_novelty": "Moderate",
         "conclusion_validity": "Mostly follows",
-        "premise_coverage_0": 1,
-        "premise_coverage_1": 1
+        "premise_coverage_0": 50.0,
+        "premise_coverage_1": 50.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -2004,8 +2025,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "nemotron": {
         "format_adherence": "Minor errors",
@@ -2018,7 +2039,8 @@
         "premise_impact": "All premises linked",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 50,
+        "premise_coverage_1": 100,
         "comment": "invalid coverage"
       }
     },
@@ -2034,8 +2056,8 @@
         "conclusion_validity": "Clearly follows",
         "conclusion_novelty": "Insightful",
         "visual_grounding": "Strictly visual",
-        "premise_coverage_0": 4,
-        "premise_coverage_1": 4
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "llava": {
         "format_adherence": "Perfect",
@@ -2048,8 +2070,8 @@
         "conclusion_validity": "Mostly follows",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 3,
-        "premise_coverage_1": 3
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -2062,8 +2084,8 @@
         "conclusion_novelty": "Moderate",
         "visual_grounding": "Strictly visual",
         "premise_impact": "All premises linked",
-        "premise_coverage_0": 2,
-        "premise_coverage_1": 2
+        "premise_coverage_0": 100.0,
+        "premise_coverage_1": 100.0
       }
     }
   },

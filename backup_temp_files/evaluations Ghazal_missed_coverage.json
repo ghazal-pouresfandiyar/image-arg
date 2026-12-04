@@ -83,7 +83,8 @@
         "format_adherence": "Minor errors",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 3,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 66.6,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -130,7 +131,8 @@
         "format_adherence": "Minor errors",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 2,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -219,7 +221,8 @@
         "format_adherence": "Minor errors",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 50,
+        "premise_coverage_1": 100,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -265,7 +268,8 @@
         "format_adherence": "Minor errors",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -354,7 +358,8 @@
         "format_adherence": "Minor errors",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 75,
+        "premise_coverage_1": 100,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -446,7 +451,8 @@
         "format_adherence": "Minor errors",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100,
         "premise_impact": "All premises linked",
         "premise_relevance_score": "All relevant",
         "quantity_compliance": "All counts correct",
@@ -494,7 +500,8 @@
         "human_alignment_1": "Conclusion only",
         "human_alignment_2": "Conclusion only",
         "comment": "not valid coverage for premise",
-        "premise_coverage_0": 1
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100
       }
     },
     "24": {
@@ -647,7 +654,8 @@
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
         "comment": "not valid coverage",
-        "premise_coverage_0": 1
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 50 
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -844,7 +852,8 @@
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
         "comment": "invalid premise coverage",
-        "premise_coverage_0": 1
+        "premise_coverage_0": 50,
+        "premise_coverage_1": 100
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -976,7 +985,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 50,
+        "premise_coverage_1": 100,
         "comment": "not vali premise"
       },
       "minicpm": {
@@ -1021,7 +1031,8 @@
         "conclusion_novelty": "Insightful",
         "human_alignment_2": "Different focus",
         "human_alignment_1": "Different focus",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 50,
+        "premise_coverage_1": 75,
         "comment": "not valid coverage"
       },
       "minicpm": {
@@ -1059,14 +1070,15 @@
         "format_adherence": "Minor errors",
         "quantity_compliance": "All counts correct",
         "premise_relevance_score": "Mostly relevant",
-        "premise_impact": "All premises linked",
+        "premise_impact": "Most premises linked",
         "conclusion_relevance_score": "All relevant",
         "conclusion_validity": "Clearly follows",
         "conclusion_novelty": "Insightful",
         "visual_grounding": "Minor external",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 75,
+        "premise_coverage_1": 75,
         "comment": "invalid coverage"
       },
       "minicpm": {
@@ -1097,7 +1109,8 @@
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
         "comment": "invalid coverage",
-        "premise_coverage_0": 1
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100
       },
       "minicpm": {
         "format_adherence": "Perfect",
@@ -1222,14 +1235,15 @@
         "format_adherence": "Minor errors",
         "quantity_compliance": "All counts correct",
         "premise_relevance_score": "All relevant",
-        "premise_impact": "All premises linked",
+        "premise_impact": "Most premises linked",
         "conclusion_relevance_score": "All relevant",
         "conclusion_validity": "Clearly follows",
         "conclusion_novelty": "Insightful",
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 66.6,
+        "premise_coverage_1": 66.6,
         "comment": "invalid premise coverage"
       },
       "llava": {
@@ -1346,7 +1360,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100,
         "comment": "invalid coverage\nwe have some interesting stufff in premises. it mention sth and then it decide that the observasion shows sth. maybe it is a conclusion"
       }
     },
@@ -1384,14 +1399,15 @@
         "format_adherence": "Minor errors",
         "quantity_compliance": "All counts correct",
         "premise_relevance_score": "All relevant",
-        "premise_impact": "All premises linked",
+        "premise_impact": "Most premises linked",
         "conclusion_relevance_score": "All relevant",
         "conclusion_validity": "Clearly follows",
         "conclusion_novelty": "Insightful",
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 50,
+        "premise_coverage_1": 75,
         "comment": "invalid coverage"
       }
     },
@@ -1415,14 +1431,15 @@
         "format_adherence": "Minor errors",
         "quantity_compliance": "All counts correct",
         "premise_relevance_score": "All relevant",
-        "premise_impact": "All premises linked",
+        "premise_impact": "Most premises linked",
         "conclusion_relevance_score": "All relevant",
         "conclusion_validity": "Mostly follows",
         "conclusion_novelty": "Paraphrase",
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Unrelated",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 75,
+        "premise_coverage_1": 75,
         "comment": "invalid coverage"
       },
       "llava": {
@@ -1481,7 +1498,8 @@
         "conclusion_novelty": "Moderate",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 33.3,
         "comment": "it saw river."
       }
     },
@@ -1832,14 +1850,15 @@
         "format_adherence": "Minor errors",
         "quantity_compliance": "All counts correct",
         "premise_relevance_score": "All relevant",
-        "premise_impact": "All premises linked",
+        "premise_impact": "Most premises linked",
         "conclusion_relevance_score": "All relevant",
         "conclusion_validity": "Clearly follows",
         "conclusion_novelty": "Insightful",
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 66.6,
+        "premise_coverage_1": 66.6,
         "comment": "invalid coverage"
       }
     },
@@ -1855,7 +1874,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100,
         "comment": "invalid coverage "
       },
       "llava": {
@@ -1928,7 +1948,8 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 100,
+        "premise_coverage_1": 100,
         "comment": "invalid coverage"
       }
     },
@@ -2018,7 +2039,8 @@
         "premise_impact": "All premises linked",
         "human_alignment_1": "Different focus",
         "human_alignment_2": "Different focus",
-        "premise_coverage_0": 1,
+        "premise_coverage_0": 50,
+        "premise_coverage_1": 100,
         "comment": "invalid coverage"
       }
     },
@@ -2067,5 +2089,5 @@
       }
     }
   },
-  "updated_at": "2026-11-26T23:54:58.757803"
+  "updated_at": "2026-11-26T22:55:43.354Z"
 }
