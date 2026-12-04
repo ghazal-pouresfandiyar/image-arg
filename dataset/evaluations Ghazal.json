@@ -1332,8 +1332,9 @@
         "visual_grounding": "Strictly visual",
         "human_alignment_1": "Strong match",
         "human_alignment_2": "Strong match",
-        "premise_coverage_0": 100.0,
-        "premise_coverage_1": 100.0
+        "premise_coverage_0": 66.6,
+        "premise_coverage_1": 33.3,
+        "premise_coverage_2": 66.6
       },
       "minicpm": {
         "format_adherence": "Perfect",

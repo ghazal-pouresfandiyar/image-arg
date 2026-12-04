@@ -4,8 +4,8 @@ import re
 from pathlib import Path
 from statistics import mean
 
-EVALUATIONS_FILE = "dataset/evaluations Amirmasoud_missed_coverage.json"
-OUTPUT_COPY_FILE = "dataset/evaluations Amirmasoud.json"
+EVALUATIONS_FILE = "backup_temp_files/evaluations Amirmasoud_missed_coverage.json"
+OUTPUT_COPY_FILE = "backup_temp_files/evaluations Amirmasoud.json"
 
 # Map each model output JSON file to its model key in evaluations Ghazal.json
 MODEL_OUTPUT_FILES = {
