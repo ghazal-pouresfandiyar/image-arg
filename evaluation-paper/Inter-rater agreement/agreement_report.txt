@@ -1,0 +1,91 @@
+===========================================================================
+INTER-RATER AGREEMENT REPORT
+Primary ordinal measure: Linear Weighted Cohen's Kappa
+Coverage measure: ICC(2,1), absolute agreement (conclusion & item-model)
+===========================================================================
+
+=== ALL MODELS ===
+
+ORDINAL METRICS
+                    metric   n  mean_1  mean_2  exact_agreement_pct  mean_absolute_difference  dist_1_pct  dist_2_pct  dist_3_pct  within_one_pct  mean_diff_r1_minus_r2  linear_weighted_kappa  linear_kappa_CI_lower  linear_kappa_CI_upper  quadratic_weighted_kappa  excluded_invalid_pairs
+        conclusion_novelty 138    3.35    3.60                43.48                     0.616       51.45        5.07        0.00           94.93                 -0.254                  0.019                 -0.121                  0.156                     0.059                       0
+conclusion_relevance_score 138    3.72    3.62                65.94                     0.391       28.99        5.07        0.00           94.93                  0.101                  0.242                  0.081                  0.404                     0.367                       0
+       conclusion_validity 138    3.82    3.67                70.29                     0.348       24.64        5.07        0.00           94.93                  0.145                  0.152                 -0.019                  0.332                     0.110                       0
+          format_adherence 138    3.52    3.83                83.33                     0.333        0.00       16.67        0.00           83.33                 -0.304                  0.441                  0.409                  0.467                     0.542                       0
+         human_alignment_1 138    3.64    3.33                53.62                     0.652       33.33        7.25        5.80           86.96                  0.319                  0.213                  0.094                  0.343                     0.301                       0
+         human_alignment_2 138    3.67    3.36                55.80                     0.616       31.16        8.70        4.35           86.96                  0.312                  0.214                  0.105                  0.335                     0.308                       0
+            premise_impact 138    3.80    3.74                65.22                     0.391       31.16        2.90        0.72           96.38                  0.058                 -0.026                 -0.137                  0.098                    -0.009                       0
+   premise_relevance_score 138    3.64    3.60                60.14                     0.449       34.78        5.07        0.00           94.93                  0.043                  0.221                  0.031                  0.400                     0.392                       0
+       quantity_compliance 138    3.91    3.93                97.10                     0.029        2.90        0.00        0.00          100.00                 -0.029                  0.806                  0.489                  0.965                     0.835                       0
+          visual_grounding 138    3.57    3.57                57.97                     0.486       36.23        5.07        0.72           94.20                 -0.007                  0.168                  0.024                  0.310                     0.177                       0
+
+PREMISE COVERAGE
+            unit   n  mean_1_pct  mean_2_pct  ICC_2_1_absolute_agreement  ICC_CI_lower  ICC_CI_upper  MAE_pct_points  RMSE_pct_points  exact_agreement_pct  within_1pct_agreement_pct
+conclusion_level 287       84.22       88.52                       0.239         0.090         0.385           15.43            28.24                63.76                      64.46
+ item_model_mean 138       84.44       89.02                       0.369         0.213         0.513           13.47            21.99                54.35                      55.07
+
+===========================================================================
+MODEL: llava
+===========================================================================
+
+ORDINAL METRICS
+                    metric  n  mean_1  mean_2  exact_agreement_pct  mean_absolute_difference  dist_1_pct  dist_2_pct  dist_3_pct  within_one_pct  mean_diff_r1_minus_r2  linear_weighted_kappa  linear_kappa_CI_lower  linear_kappa_CI_upper  quadratic_weighted_kappa  excluded_invalid_pairs
+        conclusion_novelty 46    3.26    3.54                54.35                     0.457       45.65        0.00        0.00          100.00                 -0.283                  0.309                  0.083                  0.512                     0.447                       0
+conclusion_relevance_score 46    3.65    3.37                65.22                     0.457       23.91       10.87        0.00           89.13                  0.283                  0.382                  0.139                  0.609                     0.473                       0
+       conclusion_validity 46    3.80    3.52                60.87                     0.500       28.26       10.87        0.00           89.13                  0.283                  0.070                 -0.135                  0.293                     0.040                       0
+          format_adherence 46    4.00    3.96                97.83                     0.043        0.00        2.17        0.00           97.83                  0.043                  0.000                  0.000                  0.000                     0.000                       0
+         human_alignment_1 46    3.50    3.15                47.83                     0.739       34.78       13.04        4.35           82.61                  0.348                  0.266                  0.062                  0.456                     0.402                       0
+         human_alignment_2 46    3.54    3.20                50.00                     0.652       36.96       10.87        2.17           86.96                  0.348                  0.312                  0.105                  0.501                     0.479                       0
+            premise_impact 46    3.80    3.61                54.35                     0.500       41.30        4.35        0.00           95.65                  0.196                 -0.088                 -0.284                  0.140                    -0.040                       0
+   premise_relevance_score 46    3.37    3.35                56.52                     0.500       36.96        6.52        0.00           93.48                  0.022                  0.422                  0.162                  0.639                     0.593                       0
+       quantity_compliance 46    3.78    3.85                93.48                     0.065        6.52        0.00        0.00          100.00                 -0.065                  0.795                  0.446                  1.000                     0.833                       0
+          visual_grounding 46    3.59    3.35                50.00                     0.630       39.13        8.70        2.17           89.13                  0.239                  0.125                 -0.109                  0.342                     0.144                       0
+
+PREMISE COVERAGE
+            unit   n  mean_1_pct  mean_2_pct  ICC_2_1_absolute_agreement  ICC_CI_lower  ICC_CI_upper  MAE_pct_points  RMSE_pct_points  exact_agreement_pct  within_1pct_agreement_pct
+conclusion_level 100       79.00       83.53                       0.343         0.129         0.535           16.67            28.34                58.00                      59.00
+ item_model_mean  46       79.74       84.45                       0.446         0.193         0.638           15.66            23.36                43.48                      45.65
+
+===========================================================================
+MODEL: minicpm
+===========================================================================
+
+ORDINAL METRICS
+                    metric  n  mean_1  mean_2  exact_agreement_pct  mean_absolute_difference  dist_1_pct  dist_2_pct  dist_3_pct  within_one_pct  mean_diff_r1_minus_r2  linear_weighted_kappa  linear_kappa_CI_lower  linear_kappa_CI_upper  quadratic_weighted_kappa  excluded_invalid_pairs
+        conclusion_novelty 46    3.54    3.54                34.78                     0.652       65.22        0.00        0.00          100.00                  0.000                 -0.221                 -0.474                  0.038                    -0.118                       0
+conclusion_relevance_score 46    3.83    3.61                60.87                     0.391       39.13        0.00        0.00          100.00                  0.217                  0.134                 -0.189                  0.418                     0.242                       0
+       conclusion_validity 46    3.85    3.63                69.57                     0.348       26.09        4.35        0.00           95.65                  0.217                  0.177                 -0.070                  0.437                     0.124                       0
+          format_adherence 46    4.00    4.00               100.00                     0.000        0.00        0.00        0.00          100.00                  0.000                    NaN                    NaN                    NaN                       NaN                       0
+         human_alignment_1 46    3.85    3.30                52.17                     0.674       36.96        2.17        8.70           89.13                  0.543                  0.102                 -0.054                  0.284                     0.153                       0
+         human_alignment_2 46    3.91    3.41                67.39                     0.500       21.74        4.35        6.52           89.13                  0.500                  0.197                  0.000                  0.403                     0.254                       0
+            premise_impact 46    3.87    3.87                73.91                     0.261       26.09        0.00        0.00          100.00                  0.000                 -0.150                 -0.229                 -0.045                    -0.150                       0
+   premise_relevance_score 46    3.87    3.70                63.04                     0.391       34.78        2.17        0.00           97.83                  0.174                 -0.025                 -0.186                  0.167                     0.017                       0
+       quantity_compliance 46    3.96    3.98                97.83                     0.022        2.17        0.00        0.00          100.00                 -0.022                  0.657                  0.000                  1.000                     0.657                       0
+          visual_grounding 46    3.43    3.67                58.70                     0.457       36.96        4.35        0.00           95.65                 -0.239                  0.202                 -0.034                  0.428                     0.168                       0
+
+PREMISE COVERAGE
+            unit  n  mean_1_pct  mean_2_pct  ICC_2_1_absolute_agreement  ICC_CI_lower  ICC_CI_upper  MAE_pct_points  RMSE_pct_points  exact_agreement_pct  within_1pct_agreement_pct
+conclusion_level 95       90.53       95.61                       0.060        -0.102         0.353           11.05            26.77                81.05                      81.05
+ item_model_mean 46       90.22       96.01                       0.232        -0.089         0.559            9.78            20.26                73.91                      73.91
+
+===========================================================================
+MODEL: nemotron
+===========================================================================
+
+ORDINAL METRICS
+                    metric  n  mean_1  mean_2  exact_agreement_pct  mean_absolute_difference  dist_1_pct  dist_2_pct  dist_3_pct  within_one_pct  mean_diff_r1_minus_r2  linear_weighted_kappa  linear_kappa_CI_lower  linear_kappa_CI_upper  quadratic_weighted_kappa  excluded_invalid_pairs
+        conclusion_novelty 46    3.24    3.72                41.30                     0.739       43.48       15.22        0.00           84.78                 -0.478                 -0.024                 -0.194                  0.161                    -0.137                       0
+conclusion_relevance_score 46    3.70    3.89                71.74                     0.326       23.91        4.35        0.00           95.65                 -0.196                  0.097                 -0.141                  0.325                     0.207                       0
+       conclusion_validity 46    3.80    3.87                80.43                     0.196       19.57        0.00        0.00          100.00                 -0.065                  0.289                 -0.079                  0.623                     0.289                       0
+          format_adherence 46    2.57    3.52                52.17                     0.957        0.00       47.83        0.00           52.17                 -0.957                  0.343                  0.281                  0.403                     0.439                       0
+         human_alignment_1 46    3.59    3.52                60.87                     0.543       28.26        6.52        4.35           89.13                  0.065                  0.245                  0.006                  0.467                     0.293                       0
+         human_alignment_2 46    3.57    3.48                50.00                     0.696       34.78       10.87        4.35           84.78                  0.087                  0.083                 -0.105                  0.292                     0.087                       0
+            premise_impact 46    3.72    3.74                67.39                     0.413       26.09        4.35        2.17           93.48                 -0.022                  0.072                 -0.146                  0.320                     0.040                       0
+   premise_relevance_score 46    3.70    3.76                60.87                     0.457       32.61        6.52        0.00           93.48                 -0.065                 -0.066                 -0.261                  0.187                    -0.111                       0
+       quantity_compliance 46    3.98    3.98               100.00                     0.000        0.00        0.00        0.00          100.00                  0.000                  1.000                  1.000                  1.000                     1.000                       0
+          visual_grounding 46    3.67    3.70                65.22                     0.370       32.61        2.17        0.00           97.83                 -0.022                  0.213                 -0.055                  0.455                     0.266                       0
+
+PREMISE COVERAGE
+            unit  n  mean_1_pct  mean_2_pct  ICC_2_1_absolute_agreement  ICC_CI_lower  ICC_CI_upper  MAE_pct_points  RMSE_pct_points  exact_agreement_pct  within_1pct_agreement_pct
+conclusion_level 92       83.37       86.61                       0.128        -0.072         0.331           18.59            29.58                52.17                      53.26
+ item_model_mean 46       83.37       86.61                       0.249        -0.020         0.501           14.98            22.24                45.65                      45.65

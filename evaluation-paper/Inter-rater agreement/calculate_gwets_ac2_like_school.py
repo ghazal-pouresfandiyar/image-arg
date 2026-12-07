@@ -11,12 +11,13 @@ FILE_RATER_2 = Path("dataset/evaluations Ghazal.json")
 RATER_1_NAME = "Amirmasoud"
 RATER_2_NAME = "Ghazal"
 
-# Adjust or extend mappings if you add new labels or change ordering
+# Full 4-point ordinal rubric mappings (matches calculate_inter_rater_agreement.py)
 ORDINAL_MAPS = {
     "conclusion_novelty": {
-        "Paraphrase": 1,
-        "Moderate": 2,
-        "Insightful": 3,
+        "Copy": 1,
+        "Paraphrase": 2,
+        "Moderate": 3,
+        "Insightful": 4,
     },
     "conclusion_relevance_score": {
         "Mostly irrelevant": 1,
@@ -25,9 +26,10 @@ ORDINAL_MAPS = {
         "All relevant": 4,
     },
     "conclusion_validity": {
-        "Weakly follows": 1,
-        "Mostly follows": 2,
-        "Clearly follows": 3,
+        "Does not follow": 1,
+        "Weakly follows": 2,
+        "Mostly follows": 3,
+        "Clearly follows": 4,
     },
     "format_adherence": {
         "Complete failure": 1,
@@ -60,9 +62,10 @@ ORDINAL_MAPS = {
         "All relevant": 4,
     },
     "quantity_compliance": {
-        "More than 2 counts off": 1,
-        "2 or less than 2 counts off": 2,
-        "All counts correct": 3,
+        "Ignores all limits": 1,
+        "More than 2 counts off": 2,
+        "2 or less than 2 counts off": 3,
+        "All counts correct": 4,
     },
     "visual_grounding": {
         "Heavy external": 1,
@@ -73,11 +76,16 @@ ORDINAL_MAPS = {
 }
 
 
-
 # ---------------------------------------------------------------------------
 # 2. Agreement math: Exact, Within-1, Weighted Kappa, and Gwet's AC2
 # ---------------------------------------------------------------------------
-def evaluate_pair(r1: np.ndarray, r2: np.ndarray, scale_min: float, scale_max: float, weight_type: str = "linear") -> dict:
+def evaluate_pair(
+    r1: np.ndarray,
+    r2: np.ndarray,
+    scale_min: float,
+    scale_max: float,
+    weight_type: str = "linear",
+) -> dict:
     r1 = np.asarray(r1, dtype=float)
     r2 = np.asarray(r2, dtype=float)
     valid = ~(np.isnan(r1) | np.isnan(r2))
@@ -148,15 +156,6 @@ def main(weight_type: str = "linear"):
 
     shared_items = sorted(set(d1.keys()) & set(d2.keys()), key=lambda x: int(x) if x.isdigit() else x)
 
-    # Discover numeric premise_coverage_* fields as well
-    all_keys = set()
-    for item in shared_items:
-        for model in set(d1[item].keys()) & set(d2[item].keys()):
-            all_keys.update(d1[item][model].keys())
-            all_keys.update(d2[item][model].keys())
-
-    premise_cols = sorted(k for k in all_keys if k.startswith("premise_coverage_"))
-
     dist_rows = []
     summary_rows = []
 
@@ -194,23 +193,54 @@ def main(weight_type: str = "linear"):
         if metrics_res:
             summary_rows.append({"metric": metric, **metrics_res})
 
-    # B) Numeric premise_coverage_* fields (when both raters annotated that premise index)
-    for col in premise_cols:
-        r1_vals, r2_vals = [], []
-        for item in shared_items:
-            for model in sorted(set(d1[item].keys()) & set(d2[item].keys())):
-                v1 = d1[item][model].get(col)
-                v2 = d2[item][model].get(col)
-                if isinstance(v1, (int, float)) and isinstance(v2, (int, float)):
-                    r1_vals.append(float(v1))
-                    r2_vals.append(float(v2))
-        if r1_vals:
-            r1_arr, r2_arr = np.array(r1_vals), np.array(r2_vals)
-            s_min = float(min(r1_arr.min(), r2_arr.min()))
-            s_max = float(max(r1_arr.max(), r2_arr.max()))
-            metrics_res = evaluate_pair(r1_arr, r2_arr, s_min, s_max, weight_type=weight_type)
-            if metrics_res:
-                summary_rows.append({"metric": col, **metrics_res})
+    # B) Pooled numeric premise_coverage_* fields (fixed 0-100% scale)
+    #    1. conclusion_level: all premise_coverage_k pooled across images & models
+    #    2. item_model_mean: averaged per (item, model) pair for equal weighting
+    cov_records = []
+    for item in shared_items:
+        for model in sorted(set(d1[item].keys()) & set(d2[item].keys())):
+            a1, a2 = d1[item][model], d2[item][model]
+            cov_keys = sorted(
+                k for k in (set(a1.keys()) & set(a2.keys()))
+                if k.startswith("premise_coverage_")
+            )
+            for col in cov_keys:
+                v1, v2 = a1[col], a2[col]
+                if (
+                    isinstance(v1, (int, float))
+                    and not isinstance(v1, bool)
+                    and isinstance(v2, (int, float))
+                    and not isinstance(v2, bool)
+                    and np.isfinite(v1)
+                    and np.isfinite(v2)
+                ):
+                    cov_records.append((item, model, col, float(v1), float(v2)))
+
+    if cov_records:
+        cov_df = pd.DataFrame(cov_records, columns=["item_id", "model", "key", "r1", "r2"])
+
+        # Conclusion-level pooled coverage (0-100% scale)
+        conc_res = evaluate_pair(
+            cov_df["r1"].to_numpy(),
+            cov_df["r2"].to_numpy(),
+            scale_min=0.0,
+            scale_max=100.0,
+            weight_type=weight_type,
+        )
+        if conc_res:
+            summary_rows.append({"metric": "premise_coverage_conclusion_level", **conc_res})
+
+        # Item-model mean coverage (0-100% scale)
+        agg_df = cov_df.groupby(["item_id", "model"], as_index=False)[["r1", "r2"]].mean()
+        agg_res = evaluate_pair(
+            agg_df["r1"].to_numpy(),
+            agg_df["r2"].to_numpy(),
+            scale_min=0.0,
+            scale_max=100.0,
+            weight_type=weight_type,
+        )
+        if agg_res:
+            summary_rows.append({"metric": "premise_coverage_item_model_mean", **agg_res})
 
     dist_df = pd.DataFrame(dist_rows)
     summary_df = pd.DataFrame(summary_rows)

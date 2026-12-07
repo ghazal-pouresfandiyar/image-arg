@@ -1,0 +1,41 @@
+metric,score,category,Amirmasoud_count,Amirmasoud_%,Ghazal_count,Ghazal_%
+conclusion_novelty,1,Copy,0,0.0,0,0.0
+conclusion_novelty,2,Paraphrase,12,8.7,4,2.9
+conclusion_novelty,3,Moderate,66,47.8,47,34.1
+conclusion_novelty,4,Insightful,60,43.5,87,63.0
+conclusion_relevance_score,1,Mostly irrelevant,2,1.4,2,1.4
+conclusion_relevance_score,2,Partially relevant,3,2.2,8,5.8
+conclusion_relevance_score,3,Mostly relevant,26,18.8,30,21.7
+conclusion_relevance_score,4,All relevant,107,77.5,98,71.0
+conclusion_validity,1,Does not follow,0,0.0,0,0.0
+conclusion_validity,2,Weakly follows,0,0.0,8,5.8
+conclusion_validity,3,Mostly follows,25,18.1,29,21.0
+conclusion_validity,4,Clearly follows,113,81.9,101,73.2
+format_adherence,1,Complete failure,22,15.9,0,0.0
+format_adherence,2,Partial failure,0,0.0,1,0.7
+format_adherence,3,Minor errors,0,0.0,22,15.9
+format_adherence,4,Perfect,116,84.1,115,83.3
+human_alignment_1,1,Unrelated,7,5.1,13,9.4
+human_alignment_1,2,Conclusion only,11,8.0,4,2.9
+human_alignment_1,3,Different focus,6,4.3,46,33.3
+human_alignment_1,4,Strong match,114,82.6,75,54.3
+human_alignment_2,1,Unrelated,5,3.6,11,8.0
+human_alignment_2,2,Conclusion only,12,8.7,7,5.1
+human_alignment_2,3,Different focus,6,4.3,41,29.7
+human_alignment_2,4,Strong match,115,83.3,79,57.2
+premise_impact,1,Most premises orphaned,1,0.7,0,0.0
+premise_impact,2,Some premises orphaned,1,0.7,5,3.6
+premise_impact,3,Most premises linked,23,16.7,26,18.8
+premise_impact,4,All premises linked,113,81.9,107,77.5
+premise_relevance_score,1,Mostly irrelevant,3,2.2,3,2.2
+premise_relevance_score,2,Partially relevant,5,3.6,7,5.1
+premise_relevance_score,3,Mostly relevant,30,21.7,32,23.2
+premise_relevance_score,4,All relevant,100,72.5,96,69.6
+quantity_compliance,1,Ignores all limits,0,0.0,0,0.0
+quantity_compliance,2,More than 2 counts off,1,0.7,1,0.7
+quantity_compliance,3,2 or less than 2 counts off,11,8.0,7,5.1
+quantity_compliance,4,All counts correct,126,91.3,130,94.2
+visual_grounding,1,Heavy external,0,0.0,2,1.4
+visual_grounding,2,Some external,7,5.1,6,4.3
+visual_grounding,3,Minor external,46,33.3,41,29.7
+visual_grounding,4,Strictly visual,85,61.6,89,64.5

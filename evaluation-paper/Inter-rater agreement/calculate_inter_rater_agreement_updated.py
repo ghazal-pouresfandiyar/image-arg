@@ -1,4 +1,3 @@
-
 import io
 import json
 from pathlib import Path
@@ -145,7 +144,6 @@ def distance_metrics(s1, s2):
             np.mean(diffs == 3) * 100, 2
         ),
     }
-
 
 
 def extra_stats(s1, s2):
@@ -429,41 +427,70 @@ def evaluate_ordinal(records):
 # PREMISE COVERAGE EVALUATION
 # ============================================================
 
+def _coverage_stats(values, clusters, unit_label):
+    """Compute agreement statistics for numeric premise coverage (0-100%)."""
+
+    values = np.asarray(values, dtype=float)
+    clusters = np.asarray(clusters)
+
+    icc = icc_2_1(values)
+    ci = icc_ci(values, clusters)
+    diffs = np.abs(values[:, 0] - values[:, 1])
+
+    return {
+        "unit": unit_label,
+        "n": len(values),
+        "mean_1_pct": safe_round(np.mean(values[:, 0]), 2),
+        "mean_2_pct": safe_round(np.mean(values[:, 1]), 2),
+        "ICC_2_1_absolute_agreement": safe_round(icc),
+        "ICC_CI_lower": safe_round(ci[0]),
+        "ICC_CI_upper": safe_round(ci[1]),
+        "MAE_pct_points": safe_round(np.mean(diffs), 2),
+        "RMSE_pct_points": safe_round(np.sqrt(np.mean(diffs ** 2)), 2),
+        "exact_agreement_pct": safe_round(np.mean(diffs == 0) * 100, 2),
+        "within_1pct_agreement_pct": safe_round(np.mean(diffs <= 1.0) * 100, 2),
+    }
+
+
 def evaluate_coverage(records):
+    """
+    Evaluate premise coverage at two complementary levels:
+      1. conclusion_level: every premise_coverage_k is one observation
+         (cluster-bootstrapped by item_id).
+      2. item_model_mean: average coverage across conclusions per
+         (item_id, model) pair so each pair gets equal weight regardless
+         of how many conclusions the model produced.
+    """
 
     if not records:
         return None
 
     # Each record: item_id, model, conclusion_key, rater1, rater2
+    conc_values = np.array(
+        [[r[3], r[4]] for r in records],
+        dtype=float,
+    )
+    conc_clusters = np.array([r[0] for r in records])
+    conc_summary = _coverage_stats(
+        conc_values,
+        conc_clusters,
+        "conclusion_level",
+    )
 
-    values = np.array([
-        [r[3], r[4]]
-        for r in records
-    ], dtype=float)
+    df = pd.DataFrame(
+        records,
+        columns=["item_id", "model", "key", "r1", "r2"],
+    )
+    agg = df.groupby(["item_id", "model"], as_index=False)[["r1", "r2"]].mean()
+    agg_values = agg[["r1", "r2"]].to_numpy(dtype=float)
+    agg_clusters = agg["item_id"].to_numpy()
+    agg_summary = _coverage_stats(
+        agg_values,
+        agg_clusters,
+        "item_model_mean",
+    )
 
-    clusters = np.array([
-        r[0]
-        for r in records
-    ])
-
-    icc = icc_2_1(values)
-    ci = icc_ci(values, clusters)
-
-    differences = np.abs(values[:, 0] - values[:, 1])
-
-    return {
-        "n_conclusions": len(values),
-        "ICC_2_1_absolute_agreement": safe_round(icc),
-        "ICC_CI_lower": safe_round(ci[0]),
-        "ICC_CI_upper": safe_round(ci[1]),
-        "MAE_supporting_premises": safe_round(
-            np.mean(differences)
-        ),
-        "exact_count_agreement_pct": safe_round(
-            np.mean(differences == 0) * 100,
-            2,
-        ),
-    }
+    return pd.DataFrame([conc_summary, agg_summary])
 
 
 # ============================================================
@@ -586,7 +613,7 @@ def main():
     log("=" * 75)
     log("INTER-RATER AGREEMENT REPORT")
     log("Primary ordinal measure: Linear Weighted Cohen's Kappa")
-    log("Coverage measure: ICC(2,1), absolute agreement")
+    log("Coverage measure: ICC(2,1), absolute agreement (conclusion & item-model)")
     log("=" * 75)
 
     # --------------------------------------------------------
@@ -604,8 +631,8 @@ def main():
 
     log("\nPREMISE COVERAGE")
     log(
-        str(coverage)
-        if coverage is not None
+        coverage.to_string(index=False)
+        if coverage is not None and not coverage.empty
         else "No coverage data"
     )
 
@@ -649,8 +676,8 @@ def main():
 
         log("\nPREMISE COVERAGE")
         log(
-            str(m_coverage)
-            if m_coverage is not None
+            m_coverage.to_string(index=False)
+            if m_coverage is not None and not m_coverage.empty
             else "No coverage data"
         )
 

@@ -1,0 +1,109 @@
+======================================================================
+Metric: conclusion_novelty (Binary: 1-2 vs 3-4)
+Agreements: 124 | Disagreements: 14 | Total: 138 | Kappa: 0.0852
+----------------------------------------------------------------------
+Ghazal      Low (1-2)  High (3-4)
+Amirmasoud                       
+Low (1-2)           1          11
+High (3-4)          3         123
+
+======================================================================
+Metric: conclusion_relevance_score (Binary: 1-2 vs 3-4)
+Agreements: 127 | Disagreements: 11 | Total: 138 | Kappa: 0.2294
+----------------------------------------------------------------------
+Ghazal      Low (1-2)  High (3-4)
+Amirmasoud                       
+Low (1-2)           2           3
+High (3-4)          8         125
+
+======================================================================
+Metric: conclusion_validity (Binary: 1-2 vs 3-4)
+Agreements: 130 | Disagreements: 8 | Total: 138 | Kappa: 0.0000
+----------------------------------------------------------------------
+Ghazal      Low (1-2)  High (3-4)
+Amirmasoud                       
+Low (1-2)           0           0
+High (3-4)          8         130
+
+======================================================================
+Metric: format_adherence (Binary: 1-2 vs 3-4)
+Agreements: 115 | Disagreements: 23 | Total: 138 | Kappa: -0.0141
+----------------------------------------------------------------------
+Ghazal      Low (1-2)  High (3-4)
+Amirmasoud                       
+Low (1-2)           0          22
+High (3-4)          1         115
+
+======================================================================
+Metric: human_alignment_1 (Binary: 1-2 vs 3-4)
+Agreements: 117 | Disagreements: 21 | Total: 138 | Kappa: 0.3129
+----------------------------------------------------------------------
+Ghazal      Low (1-2)  High (3-4)
+Amirmasoud                       
+Low (1-2)           7          11
+High (3-4)         10         110
+
+======================================================================
+Metric: human_alignment_2 (Binary: 1-2 vs 3-4)
+Agreements: 115 | Disagreements: 23 | Total: 138 | Kappa: 0.2475
+----------------------------------------------------------------------
+Ghazal      Low (1-2)  High (3-4)
+Amirmasoud                       
+Low (1-2)           6          11
+High (3-4)         12         109
+
+======================================================================
+Metric: premise_impact (Binary: 1-2 vs 3-4)
+Agreements: 131 | Disagreements: 7 | Total: 138 | Kappa: -0.0211
+----------------------------------------------------------------------
+Ghazal      Low (1-2)  High (3-4)
+Amirmasoud                       
+Low (1-2)           0           2
+High (3-4)          5         131
+
+======================================================================
+Metric: premise_relevance_score (Binary: 1-2 vs 3-4)
+Agreements: 126 | Disagreements: 12 | Total: 138 | Kappa: 0.2874
+----------------------------------------------------------------------
+Ghazal      Low (1-2)  High (3-4)
+Amirmasoud                       
+Low (1-2)           3           5
+High (3-4)          7         123
+
+======================================================================
+Metric: quantity_compliance (Binary: 1-2 vs 3-4)
+Agreements: 138 | Disagreements: 0 | Total: 138 | Kappa: 1.0000
+----------------------------------------------------------------------
+Ghazal      Low (1-2)  High (3-4)
+Amirmasoud                       
+Low (1-2)           1           0
+High (3-4)          0         137
+
+======================================================================
+Metric: visual_grounding (Binary: 1-2 vs 3-4)
+Agreements: 125 | Disagreements: 13 | Total: 138 | Kappa: 0.0838
+----------------------------------------------------------------------
+Ghazal      Low (1-2)  High (3-4)
+Amirmasoud                       
+Low (1-2)           1           6
+High (3-4)          7         124
+
+======================================================================
+OVERALL BINARY SUMMARY (1-2 vs 3-4)
+======================================================================
+                    Metric  Total  Agreements  Disagreements  Agreement % Binary Kappa
+        conclusion_novelty    138         124             14        89.86       0.0852
+conclusion_relevance_score    138         127             11        92.03       0.2294
+       conclusion_validity    138         130              8        94.20       0.0000
+          format_adherence    138         115             23        83.33      -0.0141
+         human_alignment_1    138         117             21        84.78       0.3129
+         human_alignment_2    138         115             23        83.33       0.2475
+            premise_impact    138         131              7        94.93      -0.0211
+   premise_relevance_score    138         126             12        91.30       0.2874
+       quantity_compliance    138         138              0       100.00       1.0000
+          visual_grounding    138         125             13        90.58       0.0838
+
+Pooled Totals Across All Binary Metrics:
+  Agreements:    1248 (90.43%)
+  Disagreements: 132 (9.57%)
+  Total Ratings: 1380

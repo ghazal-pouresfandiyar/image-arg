@@ -1,0 +1,126 @@
+Image 1 | LLaVA | Amirmasoud: The second premise focuses on the lack of human activity, which is profound.
+
+Image 1 | LLaVA | Ghazal: llava saw no visible sign
+
+Image 1 | MiniCPM | Ghazal: minicpm saw little vegetation and source of water
+
+
+
+Image 5 | LLaVA | Amirmasoud: Did not address the main problem, wildfires.
+
+Image 5 | LLaVA | Ghazal: both human mentioned wildfire because of the label
+
+
+
+Image 8 | LLaVA | Ghazal: llava saw no sign of rain and vegetation and no clouds in the sky and no other human-made stuff
+
+Image 8 | Nemotron | Amirmasoud: The reviewer's opinion is that the picture clearly identifies a region with a history of desertification, now a new phenomenon.
+
+
+
+Image 10 | LLaVA | Ghazal: size of the image was effective because it cant sees correctly.
+
+
+
+Image 11 | LLaVA | Ghazal: llava saw no clouds
+
+
+
+Image 13 | MiniCPM | Ghazal: the water changes from blue then green then yello but it mentioned from yellow to green!
+
+
+
+Image 14 | MiniCPM | Ghazal: many of the models refered to the hunting seals for polar bear while there were no eals in them. interesting
+
+
+
+Image 24 | Nemotron | Ghazal: two premises are almost the same! repeated one.
+
+
+
+Image 25 | LLaVA | Ghazal: the model saw ow sign of snow while seeeing santa
+
+Image 25 | MiniCPM | Ghazal: it couldnt recognise santa maybe becsuse there is no snow. it just mentioned a person in red dress. and in the conclusion also we have no clue of santa
+
+Image 25 | Nemotron | Ghazal: it kind of has some conclusion in the premises.
+
+
+
+Image 28 | Nemotron | Ghazal: it saws the group of alive animal which are not that much visibile on first look.
+
+
+
+Image 29 | LLaVA | Ghazal: interesting llava used an if and else if while there is doubt about eclipse. in conclusion.
+
+
+
+Image 31 | LLaVA | Ghazal: interesting. in some premises models generate conlcusion. they saw sth aqnd theay decide what would it shows.
+
+
+
+Image 34 | LLaVA | Ghazal: evsluation was hard because c1 might be similar to h1 while c2 has another focus.
+
+
+
+Image 43 | Nemotron | Ghazal: saw no visible vegetation
+
+
+
+Image 48 | LLaVA | Ghazal: it saw no visible sign
+
+
+
+Image 54 | MiniCPM | Ghazal: one of the conclusions is fro the image not premises
+
+
+
+Image 55 | LLaVA | Ghazal: no people or animal
+
+
+
+Image 64 | Nemotron | Ghazal: we have some interesting stufff in premises. it mention sth and then it decide that the observasion shows sth. maybe it is a conclusion
+
+
+
+Image 66 | LLaVA | Ghazal: it saw book while we dont see book
+
+
+
+Image 67 | MiniCPM | Ghazal: it didnt see the. mask which was an important sign
+
+
+
+Image 68 | LLaVA | Ghazal: it really sa that people are not there. and then conclude evacuation orders
+
+Image 68 | Nemotron | Ghazal: it saw river.
+
+
+
+Image 69 | LLaVA | Ghazal: it saw 2 map. while we hwve only one
+
+
+
+Image 70 | LLaVA | Ghazal: much better than human
+
+
+
+Image 72 | LLaVA | Ghazal: nice. that ot saw urban deelopment while human didnt
+
+Image 72 | Nemotron | Ghazal: nice that it could saw the roads and houses while human didnt
+
+
+
+Image 79 | MiniCPM | Ghazal: interesting: didnt mention the difference between the ice size in top and buttom images in premises. but we have it in conclusion.
+
+
+
+Image 85 | MiniCPM | Ghazal: interesting it saw the religious structure
+
+
+
+Image 86 | LLaVA | Ghazal: the premises are not sentence. the verb is nt correct. they dont have period at the end. we can get the meaning but the grammer is not correc.t
+
+Image 86 | MiniCPM | Ghazal: it didnt mentioned that polar bear is thin.
+
+
+1. Reasoning from Visual Absence ("Negative Visual Grounding")Observation: VLMs—most notably LLaVA—frequently treat the absence of expected objects or conditions as explicit visual evidence. Rather than functioning as a hallucination, this negative grounding drives some of the models' strongest causal inferences (e.g., inferring evacuation orders from empty streets or climate anomalies from a snowless Santa).Image 1 (LLaVA): Noted the lack of human activity (called "profound" by Amirmasoud) and "no visible sign".   Image 8 (LLaVA): Identified no sign of rain, vegetation, clouds, or human-made structures.   Image 11 (LLaVA): Noted "no clouds".   Image 25 (LLaVA): Noted "no sign of snow while seeing Santa".   Image 43 (Nemotron): Noted "no visible vegetation".   Image 48 (LLaVA): Noted "no visible sign".   Image 55 (LLaVA): Noted "no people or animal".   Image 68 (LLaVA): Observed that people are absent and concluded evacuation orders.   2. Fine-Grained Visual Perception (Outperforming Humans)Observation: Models occasionally demonstrate stronger peripheral visual detection than human annotators, catching subtle background details—such as distant animals, infrastructure, or religious structures—that humans overlook when forming a quick high-level gist.Image 1 (MiniCPM): Spotted sparse vegetation and a water source.Image 28 (Nemotron): Spotted a group of live animals not easily visible at first glance.Image 68 (Nemotron): Spotted a river.Image 70 (LLaVA): Rated as "much better than human".Image 72 (LLaVA & Nemotron): Both identified urban development, roads, and houses that human annotators missed.Image 85 (MiniCPM): Identified a religious structure.3. Argument Structure Leakage (Premise–Conclusion Blurring & Visual Bypass)Observation: Even when models produce valid arguments, they struggle to maintain a strict boundary between observation (premise) and inference (conclusion). This manifests in two opposite failure modes: premise-level leakage (smuggling interpretive claims into premises, seen in Nemotron and LLaVA) and visual bypass (drawing a conclusion directly from the image while omitting the supporting observation from the premises, seen in MiniCPM).Image 24 (Nemotron): Repeated essentially the same premise twice.Image 25 (Nemotron): Included concluding statements inside the premises.Image 31 (LLaVA): Generated conclusions inside premises by immediately stating what an observation "shows".Image 64 (Nemotron): Mentioned an observation and immediately decided what it indicates within the premise.Image 54 (MiniCPM): Derived one of the conclusions directly from the image rather than the stated premises.Image 79 (MiniCPM): Omitted the ice-size difference between the top and bottom panels in the premises, but used it in the conclusion.4. Visual Blind Spots, Hallucinations & World-Knowledge PriorsObservation: Perceptual errors split cleanly into low-level visual failures (hallucinated objects, reversed color sequences, missed severity cues) and contextual prior interference—where models either inject expected world knowledge that isn't pictured (seals near a polar bear) or fail to recognize a familiar entity when its expected visual context is missing (failing to recognize Santa without snow).Image 10 (LLaVA): Low image resolution/size prevented accurate visual perception.Image 13 (MiniCPM): Reversed the spatial color progression of the water (describing blue → green → yellow as yellow → green).Image 14 (MiniCPM): Referenced polar bears hunting seals despite no seals being present in the image.Image 25 (MiniCPM): Failed to recognize Santa (likely due to the absence of snow), describing only a "person in red dress".Image 66 (LLaVA): Hallucinated a book that is not in the image.Image 67 (MiniCPM): Missed a face mask, which was a key contextual cue.Image 69 (LLaVA): Hallucinated two maps when only one was present.Image 86 (MiniCPM): Missed that the polar bear is visibly thin/emaciated.5. Epistemic Nuance, Linguistic Friction & Evaluation ArtifactsObservation: The remaining notes highlight edge cases in both model behavior and human evaluation—including models expressing epistemic uncertainty through conditional logic, grammatical breakdown that still preserves meaning, and reference-bias artifacts where human annotators rely on dataset labels unavailable to the VLMs.Image 5 (LLaVA): Amirmasoud noted the model missed wildfires, while Ghazal noted both humans only mentioned wildfires because they saw the image's dataset label.   Image 8 (Nemotron): Amirmasoud noted the image depicts a region with a long history of desertification rather than a new phenomenon.   Image 29 (LLaVA): Used conditional ("if / else if") phrasing in the conclusion to handle uncertainty about an eclipse.   Image 34 (LLaVA): Evaluation was difficult because Conclusion 1 aligned with Human 1 while Conclusion 2 took a different focus.   Image 86 (LLaVA): Premises were ungrammatical fragments missing periods and proper verbs, though the intended meaning remained recoverable.   Would you like to turn these five categories into a concise "Qualitative Error Analysis" subsection drafted in ACL paper style?

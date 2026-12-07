@@ -1,0 +1,126 @@
+======================================================================
+Metric: conclusion_novelty
+Agreements: 60 | Disagreements: 78 | Total: 138 | Kappa: -0.0084
+----------------------------------------------------------------------
+Ghazal      Insightful  Moderate  Paraphrase
+Amirmasoud                                  
+Insightful          38        20           2
+Moderate            44        21           1
+Paraphrase           5         6           1
+
+======================================================================
+Metric: conclusion_relevance_score
+Agreements: 91 | Disagreements: 47 | Total: 138 | Kappa: 0.1631
+----------------------------------------------------------------------
+Ghazal              All relevant  Mostly irrelevant  Mostly relevant  Partially relevant
+Amirmasoud                                                                              
+All relevant                  82                  0               21                   4
+Mostly irrelevant              0                  1                1                   0
+Mostly relevant               15                  1                7                   3
+Partially relevant             1                  0                1                   1
+
+======================================================================
+Metric: conclusion_validity
+Agreements: 97 | Disagreements: 41 | Total: 138 | Kappa: 0.1807
+----------------------------------------------------------------------
+Ghazal           Clearly follows  Mostly follows  Weakly follows
+Amirmasoud                                                      
+Clearly follows               87              19               7
+Mostly follows                14              10               1
+Weakly follows                 0               0               0
+
+======================================================================
+Metric: format_adherence
+Agreements: 115 | Disagreements: 23 | Total: 138 | Kappa: 0.4435
+----------------------------------------------------------------------
+Ghazal            Complete failure  Minor errors  Partial failure  Perfect
+Amirmasoud                                                                
+Complete failure                 0            22                0        0
+Minor errors                     0             0                0        0
+Partial failure                  0             0                0        0
+Perfect                          0             0                1      115
+
+======================================================================
+Metric: human_alignment_1
+Agreements: 74 | Disagreements: 64 | Total: 138 | Kappa: 0.1241
+----------------------------------------------------------------------
+Ghazal           Conclusion only  Different focus  Strong match  Unrelated
+Amirmasoud                                                                
+Conclusion only                1                3             3          4
+Different focus                0                3             1          2
+Strong match                   2               37            69          6
+Unrelated                      1                3             2          1
+
+======================================================================
+Metric: human_alignment_2
+Agreements: 77 | Disagreements: 61 | Total: 138 | Kappa: 0.1207
+----------------------------------------------------------------------
+Ghazal           Conclusion only  Different focus  Strong match  Unrelated
+Amirmasoud                                                                
+Conclusion only                1                5             3          3
+Different focus                0                2             2          2
+Strong match                   5               32            73          5
+Unrelated                      1                2             1          1
+
+======================================================================
+Metric: premise_impact
+Agreements: 90 | Disagreements: 48 | Total: 138 | Kappa: -0.0431
+----------------------------------------------------------------------
+Ghazal                  All premises linked  Most premises linked  Most premises orphaned  Some premises orphaned
+Amirmasoud                                                                                                       
+All premises linked                      87                    22                       0                       4
+Most premises linked                     19                     3                       0                       1
+Most premises orphaned                    1                     0                       0                       0
+Some premises orphaned                    0                     1                       0                       0
+
+======================================================================
+Metric: premise_relevance_score
+Agreements: 83 | Disagreements: 55 | Total: 138 | Kappa: 0.1007
+----------------------------------------------------------------------
+Ghazal              All relevant  Mostly irrelevant  Mostly relevant  Partially relevant
+Amirmasoud                                                                              
+All relevant                  74                  0               23                   3
+Mostly irrelevant              0                  2                0                   1
+Mostly relevant               19                  1                7                   3
+Partially relevant             3                  0                2                   0
+
+======================================================================
+Metric: quantity_compliance
+Agreements: 134 | Disagreements: 4 | Total: 138 | Kappa: 0.7865
+----------------------------------------------------------------------
+Ghazal                       2 or less than 2 counts off  All counts correct  More than 2 counts off
+Amirmasoud                                                                                          
+2 or less than 2 counts off                            7                   4                       0
+All counts correct                                     0                 126                       0
+More than 2 counts off                                 0                   0                       1
+
+======================================================================
+Metric: visual_grounding
+Agreements: 80 | Disagreements: 58 | Total: 138 | Kappa: 0.1620
+----------------------------------------------------------------------
+Ghazal           Heavy external  Minor external  Some external  Strictly visual
+Amirmasoud                                                                     
+Heavy external                0               0              0                0
+Minor external                0              19              2               25
+Some external                 1               3              0                3
+Strictly visual               1              19              4               61
+
+======================================================================
+OVERALL SUMMARY
+======================================================================
+                    Metric  Total  Agreements  Disagreements  Agreement %  Cohen's Kappa
+        conclusion_novelty    138          60             78        43.48        -0.0084
+conclusion_relevance_score    138          91             47        65.94         0.1631
+       conclusion_validity    138          97             41        70.29         0.1807
+          format_adherence    138         115             23        83.33         0.4435
+         human_alignment_1    138          74             64        53.62         0.1241
+         human_alignment_2    138          77             61        55.80         0.1207
+            premise_impact    138          90             48        65.22        -0.0431
+   premise_relevance_score    138          83             55        60.14         0.1007
+       quantity_compliance    138         134              4        97.10         0.7865
+          visual_grounding    138          80             58        57.97         0.1620
+
+Pooled Totals Across All Categorical Metrics:
+  Agreements:    901 (65.29%)
+  Disagreements: 479 (34.71%)
+  Total Ratings: 1380
